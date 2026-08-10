@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ff1c3dd2ba6e39a49b7f093bfc7ea7d3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 271257
+  packageName: Pixel Tiny Man Characters
+  packageVersion: 1.0
+  assetPath: Assets/TinyCharacters/Man2/BaseCharacter2_0.controller
+  uploadId: 629345
